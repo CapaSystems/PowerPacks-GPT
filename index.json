@@ -5,6 +5,9 @@
   "index.json": {
     "index": "index.json"
   },
+  "index.semantic.json": {
+    "semantic-index": "index.semantic.json"
+  },
   "README.md": {
     "README": "README.md"
   },
@@ -12,6 +15,7 @@
     "conventions": "docs/conventions.md",
     "faq": "docs/faq.md",
     "overview": "docs/overview.md",
+    "reference-index": "docs/reference-index.md",
     "structure": "docs/structure.md",
     "troubleshooting": "docs/troubleshooting.md",
     "workflows": "docs/workflows.md"

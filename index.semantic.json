@@ -1,0 +1,948 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "version": "2.0",
+  "lastUpdated": "2026-02-16",
+  "description": "Semantic index of all PowerPack functions with rich metadata for AI retrieval and search",
+  "categories": [
+    {
+      "id": "file-operations",
+      "name": "File Operations",
+      "icon": "📁",
+      "description": "Functions for working with files, folders, and file system operations",
+      "functions": [
+        {
+          "name": "$cs.File_CopyFile",
+          "title": "Copy File",
+          "summary": "Copies a file from a source location to a destination location with optional overwrite capability. Essential for deploying configuration files, executables, or any file-based resources during package installation.",
+          "keywords": [
+            "copy file",
+            "file copy",
+            "duplicate file",
+            "replicate file",
+            "move file",
+            "file deployment",
+            "xcopy",
+            "robocopy alternative",
+            "copy with overwrite",
+            "file replication",
+            "deploy file",
+            "distribute file",
+            "copy executable",
+            "copy config",
+            "file transfer"
+          ],
+          "useWhen": [
+            "Deploying application files to specific directories",
+            "Backing up configuration files before modification",
+            "Distributing custom files to system folders",
+            "Copying executables or DLLs to installation directories",
+            "Replicating files across different locations"
+          ],
+          "reference": "reference/%24cs.File_CopyFile_20342578865.md",
+          "examples": [
+            "examples/Install-Branding - Set Desktop Wallpaper-v1.0.ps1"
+          ]
+        },
+        {
+          "name": "$cs.File_CopyTree",
+          "title": "Copy Directory Tree",
+          "summary": "Recursively copies an entire directory tree including all subdirectories and files from source to destination. Perfect for deploying complete application folders or data structures.",
+          "keywords": [
+            "copy directory",
+            "copy folder",
+            "recursive copy",
+            "copy tree",
+            "copy all files",
+            "copy subdirectories",
+            "directory replication",
+            "folder copy",
+            "xcopy tree",
+            "robocopy directory",
+            "copy folder structure",
+            "mass file copy",
+            "deploy folder",
+            "replicate directory"
+          ],
+          "useWhen": [
+            "Deploying complete application folders",
+            "Copying program files with complex directory structures",
+            "Backing up entire folder hierarchies",
+            "Migrating application data folders",
+            "Distributing folder-based resources"
+          ],
+          "reference": "reference/%24cs.File_CopyTree_20342578889.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_CreateDir",
+          "title": "Create Directory",
+          "summary": "Creates a new directory at the specified path. Automatically creates parent directories if they don't exist (similar to mkdir -p).",
+          "keywords": [
+            "create directory",
+            "create folder",
+            "make directory",
+            "mkdir",
+            "new folder",
+            "create path",
+            "ensure directory",
+            "create subdirectory",
+            "make dir",
+            "folder creation",
+            "directory creation",
+            "create parent directories"
+          ],
+          "useWhen": [
+            "Setting up application directories before installation",
+            "Creating log folders",
+            "Ensuring required directory structures exist",
+            "Preparing paths for file operations",
+            "Setting up temporary working directories"
+          ],
+          "reference": "reference/%24cs.File_CreateDir_20342578913.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_DelFile",
+          "title": "Delete File",
+          "summary": "Deletes a specified file from the file system. Use for cleanup operations or removing obsolete files.",
+          "keywords": [
+            "delete file",
+            "remove file",
+            "del file",
+            "erase file",
+            "unlink file",
+            "file deletion",
+            "file removal",
+            "cleanup file",
+            "delete executable",
+            "remove config",
+            "purge file",
+            "eliminate file",
+            "file cleanup"
+          ],
+          "useWhen": [
+            "Cleaning up temporary files after installation",
+            "Removing obsolete configuration files",
+            "Deleting old versions of files",
+            "Uninstalling application files",
+            "Clearing cache or temporary data"
+          ],
+          "reference": "reference/%24cs.File_DelFile_20342578985.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_DelTree",
+          "title": "Delete Directory Tree",
+          "summary": "Recursively deletes an entire directory tree including all subdirectories and files. Use with caution - this is a destructive operation.",
+          "keywords": [
+            "delete directory",
+            "remove folder",
+            "delete tree",
+            "recursive delete",
+            "rmdir",
+            "remove tree",
+            "delete all files",
+            "purge folder",
+            "erase directory",
+            "folder deletion",
+            "cleanup directory",
+            "delete subdirectories",
+            "remove folder tree"
+          ],
+          "useWhen": [
+            "Uninstalling applications completely",
+            "Cleaning up old installation directories",
+            "Removing temporary folder structures",
+            "Purging obsolete data folders",
+            "Complete cleanup during uninstallation"
+          ],
+          "reference": "reference/%24cs.File_DelTree_20342579009.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_DelEmptyFolder",
+          "title": "Delete Empty Folder",
+          "summary": "Deletes a folder only if it is empty (contains no files or subdirectories). Safe cleanup operation that won't remove folders with content.",
+          "keywords": [
+            "delete empty folder",
+            "remove empty directory",
+            "cleanup empty",
+            "rmdir empty",
+            "remove vacant folder",
+            "delete if empty",
+            "safe folder delete",
+            "conditional folder removal"
+          ],
+          "useWhen": [
+            "Cleanup operations that should preserve folders with content",
+            "Safe removal of temporary directories",
+            "Conditional folder cleanup",
+            "Tidy up directory structures without risking data loss"
+          ],
+          "reference": "reference/%24cs.File_DelEmptyFolder_20342578937.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_ExistFile",
+          "title": "Check If File Exists",
+          "summary": "Checks if a file exists at the specified path. Returns boolean true/false. Essential for conditional logic based on file presence.",
+          "keywords": [
+            "file exists",
+            "check file",
+            "test file",
+            "file present",
+            "file check",
+            "verify file",
+            "test path",
+            "file detection",
+            "check if file exists",
+            "file validation",
+            "test file presence",
+            "does file exist"
+          ],
+          "useWhen": [
+            "Conditional installation logic based on existing files",
+            "Checking if prerequisites are installed",
+            "Validating file deployments",
+            "Preventing file overwrites",
+            "Detecting installed applications by file presence"
+          ],
+          "reference": "reference/%24cs.File_ExistFile_20342579057.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_ExistDir",
+          "title": "Check If Directory Exists",
+          "summary": "Checks if a directory exists at the specified path. Returns boolean true/false. Use for validating folder structures.",
+          "keywords": [
+            "directory exists",
+            "folder exists",
+            "check directory",
+            "test folder",
+            "path exists",
+            "directory check",
+            "verify folder",
+            "test directory",
+            "folder validation",
+            "check if folder exists",
+            "directory detection"
+          ],
+          "useWhen": [
+            "Checking if installation directories exist",
+            "Validating paths before file operations",
+            "Conditional folder creation",
+            "Detecting installed applications by directory presence",
+            "Prerequisite validation"
+          ],
+          "reference": "reference/%24cs.File_ExistDir_20342579033.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_FindFile",
+          "title": "Find File",
+          "summary": "Searches for files matching a pattern within a specified directory. Useful for locating files when exact names are unknown.",
+          "keywords": [
+            "search file",
+            "find file",
+            "locate file",
+            "file search",
+            "wildcard search",
+            "pattern match",
+            "file lookup",
+            "discover file",
+            "locate files",
+            "search pattern",
+            "find by name",
+            "file discovery"
+          ],
+          "useWhen": [
+            "Locating log files with dynamic names",
+            "Finding version-specific files",
+            "Searching for configuration files",
+            "Discovering installed files",
+            "Wildcard-based file operations"
+          ],
+          "reference": "reference/%24cs.File_FindFile_20342579081.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_RenameFile",
+          "title": "Rename File",
+          "summary": "Renames a file from the old name to a new name. Can be used for moving files within the same directory.",
+          "keywords": [
+            "rename file",
+            "move file",
+            "file rename",
+            "change filename",
+            "rename",
+            "mv command",
+            "file move",
+            "change file name",
+            "file renaming"
+          ],
+          "useWhen": [
+            "Renaming files to match naming conventions",
+            "Moving files within a directory",
+            "Updating file names after deployment",
+            "Backing up files with different names"
+          ],
+          "reference": "reference/%24cs.File_RenameFile_20342579201.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_RenameDir",
+          "title": "Rename Directory",
+          "summary": "Renames a directory from the old name to a new name. Can be used for moving folders.",
+          "keywords": [
+            "rename directory",
+            "rename folder",
+            "move folder",
+            "directory rename",
+            "change folder name",
+            "folder renaming",
+            "mv directory"
+          ],
+          "useWhen": [
+            "Renaming installation directories",
+            "Moving folders to different locations",
+            "Updating folder names to match standards",
+            "Reorganizing directory structures"
+          ],
+          "reference": "reference/%24cs.File_RenameDir_20342579177.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_GetFileVersion",
+          "title": "Get File Version",
+          "summary": "Retrieves the file version information from an executable or DLL file. Returns version as a string (e.g., \"1.2.3.4\").",
+          "keywords": [
+            "get version",
+            "file version",
+            "exe version",
+            "dll version",
+            "version info",
+            "check version",
+            "version number",
+            "file info",
+            "version detection",
+            "get file version",
+            "read version",
+            "product version"
+          ],
+          "useWhen": [
+            "Checking installed application versions",
+            "Conditional installations based on file versions",
+            "Detecting if updates are needed",
+            "Validation of deployed files",
+            "Version compliance checking"
+          ],
+          "reference": "reference/%24cs.File_GetFileVersion_20342579105.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_GetProductVersion",
+          "title": "Get Product Version",
+          "summary": "Retrieves the product version information from an executable or DLL file. Similar to FileVersion but returns the product-level version.",
+          "keywords": [
+            "product version",
+            "get product version",
+            "version info",
+            "exe version",
+            "dll version",
+            "software version",
+            "application version",
+            "version check",
+            "version detection"
+          ],
+          "useWhen": [
+            "Determining product versions for reporting",
+            "Version-based installation decisions",
+            "Compliance and audit requirements",
+            "Validating software versions"
+          ],
+          "reference": "reference/%24cs.File_GetProductVersion_20342579153.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_GetFolderSize",
+          "title": "Get Folder Size",
+          "summary": "Calculates and returns the total size of a folder including all subdirectories and files. Returns size in bytes.",
+          "keywords": [
+            "folder size",
+            "directory size",
+            "disk space used",
+            "calculate size",
+            "get folder size",
+            "directory space",
+            "storage used",
+            "folder bytes",
+            "space calculation",
+            "disk usage"
+          ],
+          "useWhen": [
+            "Checking available space before installation",
+            "Calculating disk space requirements",
+            "Monitoring folder sizes for cleanup",
+            "Validating installation success",
+            "Disk space management"
+          ],
+          "reference": "reference/%24cs.File_GetFolderSize_20342579129.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_AppendToFile",
+          "title": "Append To File",
+          "summary": "Appends text content to the end of an existing file. Creates the file if it doesn't exist.",
+          "keywords": [
+            "append file",
+            "add to file",
+            "write append",
+            "append text",
+            "add line",
+            "append content",
+            "write to file",
+            "log to file",
+            "file append",
+            "add content"
+          ],
+          "useWhen": [
+            "Adding entries to log files",
+            "Appending configuration data",
+            "Adding lines to text files",
+            "Cumulative file updates",
+            "Log aggregation"
+          ],
+          "reference": "reference/%24cs.File_AppendToFile_20342578841.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.File_DeleteLineInFile",
+          "title": "Delete Line In File",
+          "summary": "Deletes a specific line from a text file. Useful for removing configuration entries or cleaning up file content.",
+          "keywords": [
+            "delete line",
+            "remove line",
+            "edit file",
+            "delete text",
+            "remove content",
+            "file editing",
+            "line removal",
+            "text deletion",
+            "file modification"
+          ],
+          "useWhen": [
+            "Removing specific configuration entries",
+            "Cleaning up text files",
+            "Editing configuration files",
+            "Removing obsolete entries from files"
+          ],
+          "reference": "reference/%24cs.File_DeleteLineInFile_20342578961.md",
+          "examples": []
+        }
+      ]
+    },
+    {
+      "id": "registry-operations",
+      "name": "Registry Operations",
+      "icon": "🗃️",
+      "description": "Functions for reading and writing Windows registry keys and values. Essential for application configuration, Windows settings, and software detection.",
+      "functions": [
+        {
+          "name": "$cs.Reg_CreateKey",
+          "title": "Create Registry Key",
+          "summary": "Creates a new registry key at the specified path. Creates parent keys if they don't exist. Essential for setting up registry structures before writing values.",
+          "keywords": [
+            "create registry key",
+            "create reg key",
+            "new registry key",
+            "make registry key",
+            "registry key creation",
+            "create HKLM key",
+            "create HKCU key",
+            "registry structure",
+            "create subkey",
+            "registry path creation"
+          ],
+          "useWhen": [
+            "Setting up application-specific registry structures",
+            "Preparing registry paths for configuration values",
+            "Creating organizational registry hierarchies",
+            "Ensuring registry keys exist before writing values"
+          ],
+          "reference": "reference/%24cs.Reg_CreateKey_20342579540.md",
+          "examples": [
+            "examples/Install-Branding - Set Desktop Wallpaper-v1.0.ps1",
+            "examples/Install-Disable Shutdown option in start menu-v2025.07.ps1"
+          ]
+        },
+        {
+          "name": "$cs.Reg_DeleteVariable",
+          "title": "Delete Registry Value",
+          "summary": "Deletes a specific registry value (variable) from a registry key. The key itself remains intact, only the value is removed.",
+          "keywords": [
+            "delete registry value",
+            "remove registry value",
+            "delete reg value",
+            "registry value deletion",
+            "remove DWORD",
+            "delete string value",
+            "registry cleanup",
+            "delete registry variable",
+            "remove registry entry"
+          ],
+          "useWhen": [
+            "Cleaning up obsolete registry values",
+            "Removing application configuration entries",
+            "Uninstalling registry-based settings",
+            "Resetting registry values to defaults",
+            "Registry cleanup operations"
+          ],
+          "reference": "reference/%24cs.Reg_DeleteVariable_20342579564.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_DelTree",
+          "title": "Delete Registry Tree",
+          "summary": "Recursively deletes a registry key and all its subkeys and values. Destructive operation - use with caution. Equivalent to reg delete with /f flag.",
+          "keywords": [
+            "delete registry key",
+            "remove registry key",
+            "delete registry tree",
+            "recursive registry delete",
+            "remove reg key",
+            "registry key deletion",
+            "purge registry",
+            "delete subkeys",
+            "registry cleanup",
+            "remove registry branch"
+          ],
+          "useWhen": [
+            "Complete uninstallation of application registry data",
+            "Removing entire registry branches",
+            "Cleaning up obsolete registry structures",
+            "Resetting application configurations completely",
+            "Major registry cleanup operations"
+          ],
+          "reference": "reference/%24cs.Reg_DelTree_20342579588.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_EnumKey",
+          "title": "Enumerate Registry Keys",
+          "summary": "Enumerates (lists) all subkeys under a specified registry key. Returns an array of subkey names for iteration or checking.",
+          "keywords": [
+            "enumerate registry keys",
+            "list subkeys",
+            "get subkeys",
+            "registry enumeration",
+            "list registry keys",
+            "iterate registry keys",
+            "get registry children",
+            "registry key list",
+            "subkey enumeration"
+          ],
+          "useWhen": [
+            "Discovering installed applications in registry",
+            "Iterating through registry structures",
+            "Finding software installations",
+            "Dynamic registry processing",
+            "Building lists of registry-based items"
+          ],
+          "reference": "reference/%24cs.Reg_EnumKey_20342579612.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_ExistKey",
+          "title": "Check If Registry Key Exists",
+          "summary": "Checks if a registry key exists at the specified path. Returns boolean true/false. Essential for conditional registry operations.",
+          "keywords": [
+            "registry key exists",
+            "check registry key",
+            "test registry key",
+            "registry key check",
+            "verify registry key",
+            "registry key validation",
+            "does registry key exist",
+            "key presence check"
+          ],
+          "useWhen": [
+            "Detecting if applications are installed (via registry)",
+            "Conditional registry operations",
+            "Prerequisite validation",
+            "Checking for existing configurations",
+            "Application detection logic"
+          ],
+          "reference": "reference/%24cs.Reg_ExistKey_20342579636.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_ExistVariable",
+          "title": "Check If Registry Value Exists",
+          "summary": "Checks if a specific registry value (variable) exists within a registry key. Returns boolean true/false.",
+          "keywords": [
+            "registry value exists",
+            "check registry value",
+            "test registry value",
+            "registry variable check",
+            "verify registry value",
+            "value presence check",
+            "does value exist",
+            "registry value validation"
+          ],
+          "useWhen": [
+            "Checking if specific settings are configured",
+            "Conditional value operations",
+            "Detecting application settings",
+            "Validating configuration presence",
+            "Prerequisite checking for values"
+          ],
+          "reference": "reference/%24cs.Reg_ExistVariable_20342579660.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_GetString",
+          "title": "Read Registry String",
+          "summary": "Reads a string (REG_SZ) value from the registry and returns it. Most common registry read operation for text-based configurations.",
+          "keywords": [
+            "read registry string",
+            "get registry value",
+            "registry read",
+            "read REG_SZ",
+            "get string value",
+            "registry string read",
+            "read registry data",
+            "fetch registry value",
+            "registry value retrieval"
+          ],
+          "useWhen": [
+            "Reading application configuration values",
+            "Retrieving installation paths from registry",
+            "Reading version strings",
+            "Getting user or system settings",
+            "Configuration detection"
+          ],
+          "reference": "reference/%24cs.Reg_GetString_20342579756.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_GetInteger",
+          "title": "Read Registry Integer/DWORD",
+          "summary": "Reads an integer/DWORD (REG_DWORD) value from the registry and returns it as a number. Used for numeric configurations and flags.",
+          "keywords": [
+            "read registry integer",
+            "get DWORD",
+            "read REG_DWORD",
+            "registry integer read",
+            "get numeric value",
+            "read registry number",
+            "fetch DWORD value",
+            "registry numeric read"
+          ],
+          "useWhen": [
+            "Reading numeric configuration values",
+            "Getting flag settings (0/1, enabled/disabled)",
+            "Reading version numbers stored as integers",
+            "Retrieving count or size values",
+            "Numeric settings retrieval"
+          ],
+          "reference": "reference/%24cs.Reg_GetInteger_20342579708.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_GetExpandString",
+          "title": "Read Registry Expandable String",
+          "summary": "Reads an expandable string (REG_EXPAND_SZ) value from registry. These values can contain environment variable references like %ProgramFiles% that get expanded.",
+          "keywords": [
+            "read expand string",
+            "get REG_EXPAND_SZ",
+            "read expandable string",
+            "registry expand read",
+            "environment variable registry",
+            "expandable string read"
+          ],
+          "useWhen": [
+            "Reading paths with environment variables",
+            "Getting system path configurations",
+            "Reading values that reference %variables%",
+            "Path configurations with dynamic expansion"
+          ],
+          "reference": "reference/%24cs.Reg_GetExpandString_20342579684.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_GetMultiString",
+          "title": "Read Registry Multi-String",
+          "summary": "Reads a multi-string (REG_MULTI_SZ) value from registry. Returns an array of strings. Used for list-based configurations.",
+          "keywords": [
+            "read multi string",
+            "get REG_MULTI_SZ",
+            "read string array",
+            "registry multi string",
+            "read string list",
+            "registry array read",
+            "multi value read"
+          ],
+          "useWhen": [
+            "Reading list-based configurations",
+            "Getting multiple values from single entry",
+            "Reading array-type registry data",
+            "List configurations"
+          ],
+          "reference": "reference/%24cs.Reg_GetMultiString_20342579732.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_SetString",
+          "title": "Write Registry String",
+          "summary": "Writes a string (REG_SZ) value to the registry. Creates the value if it doesn't exist, overwrites if it does. Most common registry write operation.",
+          "keywords": [
+            "set registry string",
+            "write registry value",
+            "create registry value",
+            "registry write",
+            "set REG_SZ",
+            "write string value",
+            "registry string write",
+            "create string value",
+            "registry configuration",
+            "set registry data"
+          ],
+          "useWhen": [
+            "Configuring application settings",
+            "Writing installation paths",
+            "Setting text-based configurations",
+            "Storing string values in registry",
+            "Application configuration deployment"
+          ],
+          "reference": "reference/%24cs.Reg_SetString_20342579876.md",
+          "examples": [
+            "examples/Install-Branding - Set Desktop Wallpaper-v1.0.ps1"
+          ]
+        },
+        {
+          "name": "$cs.Reg_SetDword",
+          "title": "Write Registry DWORD",
+          "summary": "Writes a DWORD (REG_DWORD) 32-bit integer value to the registry. Used for numeric configurations, flags, and settings.",
+          "keywords": [
+            "set DWORD",
+            "write DWORD",
+            "set registry integer",
+            "write REG_DWORD",
+            "create DWORD",
+            "registry numeric write",
+            "set integer value",
+            "registry number",
+            "set flag",
+            "registry DWORD write"
+          ],
+          "useWhen": [
+            "Setting numeric configuration values",
+            "Writing enabled/disabled flags (0/1)",
+            "Configuring numeric settings",
+            "Setting feature flags",
+            "Numeric registry configurations"
+          ],
+          "reference": "reference/%24cs.Reg_SetDword_20342579780.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_SetQword",
+          "title": "Write Registry QWORD",
+          "summary": "Writes a QWORD (REG_QWORD) 64-bit integer value to the registry. Used for large numeric values that exceed DWORD range.",
+          "keywords": [
+            "set QWORD",
+            "write QWORD",
+            "set 64-bit value",
+            "write REG_QWORD",
+            "create QWORD",
+            "registry 64-bit",
+            "large integer registry",
+            "set large number"
+          ],
+          "useWhen": [
+            "Setting large numeric values (over 4 billion)",
+            "Writing 64-bit configurations",
+            "Large size or count values",
+            "Timestamp values in registry"
+          ],
+          "reference": "reference/%24cs.Reg_SetQword_20342579852.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_SetInteger",
+          "title": "Write Registry Integer",
+          "summary": "Writes an integer value to the registry. Similar to SetDword but more generic. Use for numeric configurations.",
+          "keywords": [
+            "set integer",
+            "write integer",
+            "set registry number",
+            "registry integer write",
+            "set numeric value",
+            "write number value"
+          ],
+          "useWhen": [
+            "Setting integer-based configurations",
+            "Writing numeric settings",
+            "Integer value configurations",
+            "Numeric registry operations"
+          ],
+          "reference": "reference/%24cs.Reg_SetInteger_20342579828.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.Reg_SetExpandString",
+          "title": "Write Registry Expandable String",
+          "summary": "Writes an expandable string (REG_EXPAND_SZ) value to registry. These values can contain environment variable references like %ProgramFiles%.",
+          "keywords": [
+            "set expand string",
+            "write REG_EXPAND_SZ",
+            "set expandable string",
+            "write expandable value",
+            "environment variable registry",
+            "expandable string write"
+          ],
+          "useWhen": [
+            "Setting paths with environment variables",
+            "Writing configurations with dynamic paths",
+            "Storing values with %variable% references",
+            "Path configurations needing expansion"
+          ],
+          "reference": "reference/%24cs.Reg_SetExpandString_20342579804.md",
+          "examples": []
+        }
+      ]
+    },
+    {
+      "id": "msi-operations",
+      "name": "MSI Operations",
+      "icon": "📦",
+      "description": "Functions for working with MSI files and Windows Installer products. Essential for MSI-based application detection and management.",
+      "functions": [
+        {
+          "name": "$cs.MSI_GetProductCodeFromMSI",
+          "title": "Get MSI Product Code",
+          "summary": "Extracts the product code (GUID) from an MSI file without installing it. Returns the GUID that uniquely identifies the MSI product. Essential for detection and removal operations.",
+          "keywords": [
+            "MSI product code",
+            "get GUID",
+            "MSI GUID",
+            "product code extraction",
+            "MSI identifier",
+            "get product code",
+            "extract GUID from MSI",
+            "MSI product ID",
+            "Windows Installer GUID",
+            "unique product identifier",
+            "msi guid extraction"
+          ],
+          "useWhen": [
+            "Getting product code for uninstall operations",
+            "MSI-based application detection",
+            "Building uninstall commands",
+            "Identifying MSI products",
+            "Pre-installation analysis of MSI files"
+          ],
+          "reference": "reference/%24cs.MSI_GetProductCodeFromMSI_20342579420.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.MSI_GetPropertyFromMSI",
+          "title": "Get MSI Property",
+          "summary": "Reads a specific property value from an MSI file without installing it. Properties include ProductName, ProductVersion, Manufacturer, etc.",
+          "keywords": [
+            "MSI properties",
+            "read MSI property",
+            "get MSI info",
+            "MSI metadata",
+            "MSI product name",
+            "MSI version",
+            "MSI manufacturer",
+            "extract MSI property",
+            "read MSI data",
+            "MSI information extraction"
+          ],
+          "useWhen": [
+            "Reading MSI product information",
+            "Getting product name or version from MSI",
+            "MSI metadata extraction",
+            "Pre-installation validation",
+            "Building dynamic installation logic"
+          ],
+          "reference": "reference/%24cs.MSI_GetPropertyFromMSI_20342579468.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.MSI_GetPropertiesFromMSI",
+          "title": "Get All MSI Properties",
+          "summary": "Retrieves all properties from an MSI file as a collection. Returns comprehensive metadata about the MSI package.",
+          "keywords": [
+            "MSI all properties",
+            "get all MSI properties",
+            "MSI metadata collection",
+            "MSI info dump",
+            "complete MSI properties",
+            "MSI property list",
+            "full MSI information"
+          ],
+          "useWhen": [
+            "Complete MSI analysis",
+            "Extracting all MSI metadata",
+            "Building detailed MSI reports",
+            "Comprehensive pre-installation checks",
+            "MSI package documentation"
+          ],
+          "reference": "reference/%24cs.MSI_GetPropertiesFromMSI_20342579444.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.MSI_IsMSIFileInstalled",
+          "title": "Check If MSI File Is Installed",
+          "summary": "Checks if a specific MSI file is installed on the system by comparing the MSI file's product code with installed products. Returns boolean.",
+          "keywords": [
+            "check MSI installed",
+            "is MSI installed",
+            "MSI detection",
+            "check installed MSI",
+            "MSI installation check",
+            "verify MSI installed",
+            "detect MSI product",
+            "MSI presence check"
+          ],
+          "useWhen": [
+            "Detecting if specific MSI version is installed",
+            "Preventing reinstallation of same MSI",
+            "Application detection logic",
+            "Upgrade vs. fresh install decisions",
+            "MSI-based prerequisite checking"
+          ],
+          "reference": "reference/%24cs.MSI_IsMSIFileInstalled_20342579492.md",
+          "examples": []
+        },
+        {
+          "name": "$cs.MSI_IsMSIGuidInstalled",
+          "title": "Check If Product GUID Is Installed",
+          "summary": "Checks if a product with a specific GUID (product code) is installed on the system. Returns boolean. Fast detection method using Windows Installer API.",
+          "keywords": [
+            "check GUID installed",
+            "is product installed",
+            "GUID detection",
+            "check product code",
+            "MSI GUID check",
+            "product code detection",
+            "verify GUID installed",
+            "Windows Installer check"
+          ],
+          "useWhen": [
+            "Fast application detection by GUID",
+            "Checking if MSI product is installed",
+            "Prerequisite validation",
+            "Detection logic for upgrades",
+            "Application presence verification"
+          ],
+          "reference": "reference/%24cs.MSI_IsMSIGuidInstalled_20342579516.md",
+          "examples": []
+        }
+      ]
+    }
+  ]
+}
